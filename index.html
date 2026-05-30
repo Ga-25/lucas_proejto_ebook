@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+        <script
+    src="https://cdn.utmify.com.br/scripts/utms/latest.js"
+    data-utmify-prevent-xcod-sck
+    data-utmify-prevent-subids
+    async
+    defer
+    ></script>
+
+        <script>
+    window.pixelId = "6a1b5a5e61765f424ae40e4b";
+    var a = document.createElement("script");
+    a.setAttribute("async", "");
+    a.setAttribute("defer", "");
+    a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+    document.head.appendChild(a);
+    </script>
+    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Método Corpo Radiante</title>
+    <style>
+        :root {
+            /* Paleta Saúde e Bem-Estar: Teal (Fresco/Saúde) + Coral (Energia) */
+            --primary: #0d9488;
+            --primary-dark: #0f766e;
+            --accent: #f97316;
+            --accent-hover: #ea580c;
+            --text: #1f2937;
+            --text-soft: #4b5563;
+            --bg: #ffffff;
+            --bg-alt: #f0fdfa;
+            --surface: #ffffff;
+            --border: #e5e7eb;
+            --success: #10b981;
+            
+            --container-width: 1180px;
+            --spacing-desktop: 120px;
+            --spacing-mobile: 64px;
+            --radius: 12px;
+        }
+
+        /* Reset & Base */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: var(--text);
+            background-color: var(--bg);
+            line-height: 1.7;
+            font-size: 17px;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4 {
+            line-height: 1.2;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 1rem;
+        }
+
+        h1 { font-size: clamp(36px, 6vw, 56px); letter-spacing: -0.02em; }
+        h2 { font-size: clamp(28px, 4vw, 40px); letter-spacing: -0.01em; }
+        h3 { font-size: clamp(22px, 3vw, 28px); }
+        
+        p { margin-bottom: 1.5rem; color: var(--text-soft); }
+        p:last-child { margin-bottom: 0; }
+
+        /* Layout */
+        .container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        section {
+            padding: var(--spacing-desktop) 0;
+        }
+
+        section:nth-child(even) {
+            background-color: var(--bg-alt);
+        }
+
+        @media (max-width: 640px) {
+            section {
+                padding: var(--spacing-mobile) 0;
+            }
+        }
+
+        /* Utilities */
+        .text-center { text-align: center; }
+        .mx-auto { margin-left: auto; margin-right: auto; }
+        .mb-2 { margin-bottom: 0.5rem; }
+        .mb-4 { margin-bottom: 1rem; }
+        .mb-8 { margin-bottom: 2rem; }
+        .mb-12 { margin-bottom: 3rem; }
+        .mt-8 { margin-top: 2rem; }
+        .mt-12 { margin-top: 3rem; }
+        
+        .label {
+            display: inline-block;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        /* Buttons */
+        .cta {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--accent);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 20px 40px;
+            font-size: 1.125rem;
+            font-weight: 700;
+            border-radius: var(--radius);
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 12px rgba(249, 115, 22, 0.3);
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .cta:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(249, 115, 22, 0.4);
+        }
+
+        .trust-line {
+            font-size: 0.875rem;
+            color: var(--text-soft);
+            margin-top: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        /* Placeholders */
+        [data-placeholder] {
+            background-color: #f3f4f6;
+            border: 2px dashed #d1d5db;
+            border-radius: var(--radius);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            color: #9ca3af;
+            font-size: 0.875rem;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        [data-placeholder="hero-image"] { aspect-ratio: 16/9; margin-top: 3rem; }
+        [data-placeholder="agitate-image"] { aspect-ratio: 4/3; margin-top: 2rem; }
+        [data-placeholder="solution-image"] { aspect-ratio: 16/9; margin-top: 2rem; }
+
+        .sra-placeholder-label {
+            padding: 1rem;
+            text-align: center;
+        }
+
+        /* Section Specifics */
+        
+        /* Hero & CTA Final (Must be centered) */
+        [data-section="hero"], [data-section="cta-final"] {
+            text-align: center;
+        }
+        
+        [data-section="hero"] h1, [data-section="hero"] p, 
+        [data-section="cta-final"] h2, [data-section="cta-final"] p {
+            margin-left: auto;
+            margin-right: auto;
+            max-width: 800px;
+        }
+
+        /* Problem Grid */
+        .pain-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-top: 3rem;
+        }
+
+        .pain-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 32px 24px;
+            border-radius: var(--radius);
+            box-shadow: 0 4px 24px rgba(0,0,0,0.03);
+        }
+
+        .pain-icon {
+            color: var(--accent);
+            margin-bottom: 16px;
+        }
+
+        /* Agitate Highlight */
+        .highlight-box {
+            background: var(--surface);
+            border-left: 4px solid var(--accent);
+            padding: 24px;
+            border-radius: 0 var(--radius) var(--radius) 0;
+            margin-top: 2rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        /* Benefits List */
+        .benefits-list {
+            list-style: none;
+            margin-top: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .benefits-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            background: var(--surface);
+            padding: 20px;
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+        }
+
+        .check-icon {
+            color: var(--success);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        /* Proof Grid */
+        .proof-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+            margin-top: 3rem;
+        }
+
+        .proof-card-empty {
+            background: var(--surface);
+            border: 2px dashed var(--border);
+            border-radius: var(--radius);
+            padding: 48px 24px;
+            text-align: center;
+            color: var(--text-soft);
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 200px;
+        }
+
+        .proof-card-empty:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+            background: var(--bg-alt);
+        }
+
+        /* Stack */
+        .stack-container {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 40px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.06);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .stack-list {
+            list-style: none;
+            margin-bottom: 32px;
+        }
+
+        .stack-list li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .stack-list li:last-child {
+            border-bottom: none;
+        }
+
+        .stack-total {
+            background: var(--bg-alt);
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        /* Objections (FAQ) */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            margin-bottom: 16px;
+            padding: 24px;
+        }
+
+        .faq-question {
+            font-weight: 700;
+            font-size: 1.125rem;
+            color: var(--text);
+            margin-bottom: 8px;
+        }
+
+        .faq-answer {
+            color: var(--text-soft);
+        }
+
+        /* Pricing */
+        .price-box {
+            margin: 2rem 0;
+        }
+        
+        .price-anchor {
+            text-decoration: line-through;
+            color: var(--text-soft);
+            font-size: 1.125rem;
+        }
+        
+        .price-current {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--text);
+            line-height: 1;
+            margin-top: 8px;
+        }
+        
+        .price-currency {
+            font-size: 1.5rem;
+            vertical-align: super;
+        }
+
+        /* Grid Layout for two columns */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+            align-items: center;
+        }
+
+        @media (max-width: 900px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .stack-container {
+                padding: 24px;
+            }
+        }
+    </style>
+
+<style id="sra-safety-styles">
+  html, body {
+    box-sizing: border-box;
+    margin: 0;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { overflow-x: hidden; }
+  body {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+  }
+  img, svg, video {
+    max-width: 100% !important;
+    height: auto !important;
+    display: block;
+  }
+  /* Evita headlines gigantes vazarem no preview estreito */
+  h1 { font-size: clamp(28px, 5vw, 56px) !important; line-height: 1.15; word-break: break-word; }
+  h2 { font-size: clamp(22px, 3.5vw, 40px) !important; line-height: 1.2; word-break: break-word; }
+  h3 { font-size: clamp(18px, 2.5vw, 28px) !important; line-height: 1.3; word-break: break-word; }
+  section, header, footer { max-width: 100%; }
+</style>
+
+
+</head>
+<body class="">
+
+    <!-- 1. HERO -->
+    <section data-section="hero">
+        <div class="container">
+            <span class="label" data-editable="" contenteditable="true" spellcheck="true">MÉTODO COMPLETO · SAÚDE E BEM-ESTAR</span>
+            <h1 data-editable="" contenteditable="true" spellcheck="true">Conquiste um corpo radiante em 90 dias sem dietas restritivas ou horas na academia</h1>
+            <p style="font-size: 1.25rem;" data-editable="" contenteditable="true" spellcheck="true">Um plano prático com treinos curtos para quem nunca se exercitou antes alcançar resultados visíveis e recuperar a energia.</p>
+            
+            <div class="mt-8">
+                <a href="#sra-cta" class="cta mx-auto">
+                    <span data-editable="" contenteditable="true" spellcheck="true">Quero Começar Meu Plano Agora</span>
+                </a>
+                <div class="trust-line">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    <span data-editable="" contenteditable="true" spellcheck="true">Acesso imediato · Garantia de 7 dias</span>
+                </div>
+            </div>
+
+            <div data-placeholder="hero-image" class="sra-has-image">
+                
+            <img src="https://yrasdncdxtbwavprttmm.supabase.co/storage/v1/object/public/ebook-images/893dd263-bb09-4757-ba2c-ab3ab0df6c3d/sales-pages/12634e3f-f6df-4c4c-b77f-588045b440fa/hero-image-ai-1780108035029.png" alt="" loading="lazy"></div>
+        </div>
+    </section>
+
+    <!-- 2. PROBLEM -->
+    <section data-section="problem">
+        <div class="container">
+            <div class="text-center mx-auto" style="max-width: 800px;">
+                <h2 data-editable="" contenteditable="true" spellcheck="true">A rotina exaustiva afasta você do corpo que deseja</h2>
+                <p data-editable="" contenteditable="true" spellcheck="true">Você acorda cansada, passa o dia resolvendo problemas e, quando chega a noite, a última coisa que quer pensar é em ir para uma academia lotada. O tempo passa e a sensação de desconforto nas próprias roupas só aumenta.</p>
+                <p data-editable="" contenteditable="true" spellcheck="true">Talvez você já tenha tentado cortar tudo o que gosta de comer, passando fome por alguns dias, apenas para desistir logo em seguida. Esse ciclo gera frustração e faz parecer que ter disposição e um corpo saudável é um privilégio para quem tem muito tempo livre.</p>
+            </div>
+
+            <div class="pain-grid">
+                <div class="pain-card">
+                    <svg class="pain-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                    <h3 data-editable="" style="font-size: 1.25rem;" contenteditable="true" spellcheck="true">Dietas que dão fome</h3>
+                    <p data-editable="" style="font-size: 0.95rem;" contenteditable="true" spellcheck="true">Cortar carboidratos e contar calorias gera estresse e quase sempre termina no temido efeito sanfona.</p>
+                </div>
+                <div class="pain-card">
+                    <svg class="pain-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    <h3 data-editable="" style="font-size: 1.25rem;" contenteditable="true" spellcheck="true">Falta de tempo</h3>
+                    <p data-editable="" style="font-size: 0.95rem;" contenteditable="true" spellcheck="true">A rotina de trabalho e casa consome suas horas, tornando impossível passar 90 minutos em uma academia.</p>
+                </div>
+                <div class="pain-card">
+                    <svg class="pain-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                    <h3 data-editable="" style="font-size: 1.25rem;" contenteditable="true" spellcheck="true">Cansaço constante</h3>
+                    <p data-editable="" style="font-size: 0.95rem;" contenteditable="true" spellcheck="true">A falta de movimento adequado drena sua energia, fazendo com que tarefas simples pareçam exaustivas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. AGITATE -->
+    <section data-section="agitate">
+        <div class="container grid-2">
+            <div>
+                <h2 data-editable="" contenteditable="true" spellcheck="true">O custo oculto de adiar sua saúde</h2>
+                <p data-editable="" contenteditable="true" spellcheck="true">Cada mês que passa sem uma mudança real torna o processo mais difícil. O metabolismo desacelera naturalmente e o cansaço que você sente hoje tende a se acumular. Ignorar os sinais do corpo não faz com que eles desapareçam.</p>
+                <p data-editable="" contenteditable="true" spellcheck="true">A frustração de olhar no espelho e não se reconhecer afeta sua confiança no trabalho, nos relacionamentos e na forma como você aproveita a vida. Roupas que antes serviam perfeitamente começam a apertar, e a escolha do que vestir se torna um momento de ansiedade.</p>
+                
+                <div class="highlight-box">
+                    <p data-editable="" style="color: var(--text); font-weight: 500; margin: 0;" contenteditable="true" spellcheck="true">Continuar no mesmo ciclo significa aceitar menos energia e menos confiança para viver seus melhores momentos nos próximos anos.</p>
+                </div>
+            </div>
+            <div>
+                <div data-placeholder="agitate-image" class="sra-has-image">
+                    
+                <img src="https://yrasdncdxtbwavprttmm.supabase.co/storage/v1/object/public/ebook-images/893dd263-bb09-4757-ba2c-ab3ab0df6c3d/sales-pages/12634e3f-f6df-4c4c-b77f-588045b440fa/agitate-image-ai-1780108046755.png" alt="" loading="lazy"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SOLUTION -->
+    <section data-section="solution">
+        <div class="container text-center mx-auto" style="max-width: 800px;">
+            <h2 data-editable="" contenteditable="true" spellcheck="true">Uma abordagem focada na constância, não no sofrimento</h2>
+            <p data-editable="" contenteditable="true" spellcheck="true">O Método Corpo Radiante foi desenhado para a realidade de quem tem uma vida ocupada. Em vez de exigir que você mude toda a sua rotina da noite para o dia, o foco está em pequenos ajustes que geram grandes resultados ao longo de 90 dias.</p>
+            <p data-editable="" contenteditable="true" spellcheck="true">A base do método combina treinos curtos de 15 a 20 minutos que você faz na sua própria sala, usando apenas o peso do corpo, com orientações alimentares simples. Você aprende a fazer escolhas melhores sem precisar pesar alimentos ou abandonar os pratos que gosta. É o fim da mentalidade de "tudo ou nada".</p>
+            
+            <div data-placeholder="solution-image" class="sra-has-image">
+                
+            <img src="https://yrasdncdxtbwavprttmm.supabase.co/storage/v1/object/public/ebook-images/893dd263-bb09-4757-ba2c-ab3ab0df6c3d/sales-pages/12634e3f-f6df-4c4c-b77f-588045b440fa/solution-image-ai-1780108057154.png" alt="" loading="lazy"></div>
+        </div>
+    </section>
+
+    <!-- 5. BENEFITS -->
+    <section data-section="benefits">
+        <div class="container grid-2">
+            <div>
+                <h2 data-editable="" contenteditable="true" spellcheck="true">O que você conquista nos próximos 90 dias</h2>
+                <p data-editable="" contenteditable="true" spellcheck="true">Ao aplicar as orientações práticas do método, sua rotina se transforma de forma natural, trazendo resultados visíveis e duradouros.</p>
+                
+                <ul class="benefits-list">
+                    <li>
+                        <svg class="check-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span data-editable="" contenteditable="true" spellcheck="true">Você vai voltar a vestir as roupas que estão guardadas no fundo do armário com conforto.</span>
+                    </li>
+                    <li>
+                        <svg class="check-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span data-editable="" contenteditable="true" spellcheck="true">Você vai ter mais energia física para brincar com os filhos e render no trabalho.</span>
+                    </li>
+                    <li>
+                        <svg class="check-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span data-editable="" contenteditable="true" spellcheck="true">Você vai construir o hábito do exercício investindo apenas 20 minutos do seu dia.</span>
+                    </li>
+                    <li>
+                        <svg class="check-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span data-editable="" contenteditable="true" spellcheck="true">Você vai entender como comer bem em qualquer situação sem precisar passar fome.</span>
+                    </li>
+                    <li>
+                        <svg class="check-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span data-editable="" contenteditable="true" spellcheck="true">Você vai olhar no espelho e sentir orgulho genuíno do seu progresso diário.</span>
+                    </li>
+                </ul>
+            </div>
+            <div style="background: var(--primary); border-radius: var(--radius); padding: 40px; color: white; display: flex; flex-direction: column; justify-content: center;">
+                <h3 data-editable="" style="color: white; margin-bottom: 24px;" contenteditable="true" spellcheck="true">Pronta para começar?</h3>
+                <p data-editable="" style="color: rgba(255,255,255,0.9); margin-bottom: 32px;" contenteditable="true" spellcheck="true">O primeiro passo para o seu novo corpo é o mais importante. Todo o material está organizado para você iniciar hoje mesmo, do zero.</p>
+                <a href="#sra-cta" class="cta" style="background: white; color: var(--primary); box-shadow: none;">
+                    <span data-editable="" contenteditable="true" spellcheck="true">Quero Acessar o Método</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. PROOF -->
+    <section data-section="proof">
+        <div class="container">
+            <div class="text-center mx-auto" style="max-width: 600px;">
+                <h2 data-editable="" contenteditable="true" spellcheck="true">O que estão dizendo</h2>
+                <p data-editable="" contenteditable="true" spellcheck="true">Pessoas reais que decidiram mudar a rotina e priorizar a própria saúde com o método.</p>
+            </div>
+
+            <div class="proof-grid">
+                <div class="proof-card-empty" data-proof-card="empty" data-editable="" contenteditable="true" spellcheck="true">
+                    + Adicionar depoimento real
+                </div>
+                <div class="proof-card-empty" data-proof-card="empty" data-editable="" contenteditable="true" spellcheck="true">
+                    + Adicionar depoimento real
+                </div>
+                <div class="proof-card-empty" data-proof-card="empty" data-editable="" contenteditable="true" spellcheck="true">
+                    + Adicionar depoimento real
+                </div>
+            </div>
+            
+            <p class="text-center mt-8" style="font-size: 0.9rem;" data-editable="" contenteditable="true" spellcheck="true">Em breve, depoimentos de alunos reais.</p>
+        </div>
+    </section>
+
+    <!-- 7. STACK -->
+    <section data-section="stack">
+        <div class="container">
+            <div class="text-center mb-12">
+                <h2 data-editable="" contenteditable="true" spellcheck="true">O que está incluso no seu acesso</h2>
+                <p data-editable="" contenteditable="true" spellcheck="true">Tudo o que você precisa para os próximos 90 dias em um único lugar.</p>
+            </div>
+
+            <div class="stack-container">
+                <ul class="stack-list">
+                    <li>
+                        <svg class="check-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span data-editable="" contenteditable="true" spellcheck="true"><strong>O Guia Completo Método Corpo Radiante:</strong> Passo a passo detalhado para os 90 dias de transformação.</span>
+                    </li>
+                    <li>
+                        <svg class="check-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span data-editable="" contenteditable="true" spellcheck="true"><strong>Cronograma de Treinos Curtos:</strong> Rotinas de 15 a 20 minutos para fazer em casa, sem equipamentos.</span>
+                    </li>
+                    <li>
+                        <svg class="check-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span data-editable="" contenteditable="true" spellcheck="true"><strong>Guia de Alimentação Prática:</strong> Orientações claras para comer bem sem dietas restritivas.</span>
+                    </li>
+                    <li>
+                        <svg class="check-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span data-editable="" contenteditable="true" spellcheck="true"><strong>Planilha de Acompanhamento:</strong> Ferramenta simples para registrar e visualizar sua evolução pessoal.</span>
+                    </li>
+                </ul>
+                
+                <div class="stack-total">
+                    <p data-editable="" style="margin: 0; font-weight: 600; color: var(--text);" contenteditable="true" spellcheck="true">Valor real de todos os materiais: R$ 197</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. OBJECTIONS -->
+    <section data-section="objections">
+        <div class="container">
+            <h2 class="text-center mb-12" data-editable="" contenteditable="true" spellcheck="true">Perguntas frequentes</h2>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" data-editable="" contenteditable="true" spellcheck="true">Nunca fiz exercícios na vida, isso é para mim?</div>
+                    <div class="faq-answer" data-editable="" contenteditable="true" spellcheck="true">Sim. O método foi criado justamente para quem está começando do absoluto zero. Os treinos respeitam o seu ritmo inicial e progridem de forma segura.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" data-editable="" contenteditable="true" spellcheck="true">Preciso comprar equipamentos caros?</div>
+                    <div class="faq-answer" data-editable="" contenteditable="true" spellcheck="true">Não. Todos os exercícios propostos utilizam apenas o peso do seu próprio corpo. Você precisa apenas de um pequeno espaço na sua casa.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" data-editable="" contenteditable="true" spellcheck="true">Quanto tempo por dia eu preciso dedicar?</div>
+                    <div class="faq-answer" data-editable="" contenteditable="true" spellcheck="true">Cerca de 15 a 20 minutos são suficientes para executar os treinos diários e aplicar as orientações do método.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" data-editable="" contenteditable="true" spellcheck="true">E se eu achar que não funciona para mim?</div>
+                    <div class="faq-answer" data-editable="" contenteditable="true" spellcheck="true">Você está protegida por uma garantia de 7 dias. Se acessar o material e decidir que não é o que você esperava, basta solicitar o reembolso e devolvemos o valor integral.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" data-editable="" contenteditable="true" spellcheck="true">Como recebo o acesso ao método?</div>
+                    <div class="faq-answer" data-editable="" contenteditable="true" spellcheck="true">Assim que o pagamento for confirmado, você receberá um e-mail com todas as instruções e o link direto para baixar e acessar todo o material imediatamente.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. CTA-FINAL -->
+    <section data-section="cta-final" id="sra-cta">
+        <div class="container">
+            <span class="label" style="color: var(--accent);" data-editable="" contenteditable="true" spellcheck="true">ACESSO LIBERADO IMEDIATAMENTE APÓS A COMPRA</span>
+            <h2 data-editable="" contenteditable="true" spellcheck="true">Dê o primeiro passo para o seu corpo radiante hoje</h2>
+            
+            <div class="price-box">
+                <div class="price-anchor" data-editable="" contenteditable="true" spellcheck="true">De R$ 197</div>
+                <div class="price-current">
+                    <span class="price-currency" data-editable="" contenteditable="true" spellcheck="true">R$</span><span data-editable="" contenteditable="true" spellcheck="true">24,99</span>
+                </div>
+                <p style="font-size: 0.9rem; margin-top: 4px;" data-editable="" contenteditable="true" spellcheck="true">Pagamento único. Sem mensalidades.</p>
+            </div>
+
+            <a href="https://pay.cakto.com.br/36keozd_906899" class="cta mx-auto mt-8">
+                <span data-editable="" contenteditable="true" spellcheck="true">Quero Garantir Meu Acesso</span>
+            </a>
+            
+            <div class="trust-line mt-8">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                <span data-editable="" contenteditable="true" spellcheck="true">Pagamento 100% seguro · Garantia incondicional de 7 dias</span>
+            </div>
+        </div>
+    </section>
+
+
+
+</body></html>
